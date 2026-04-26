@@ -99,7 +99,7 @@ La aplicación incluye múltiples visualizaciones alineadas con los principios d
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/tu_usuario/tu_repositorio.git
+git clone https://github.com/Alejandra211102/app_streamlit.git
 cd tu_repositorio
 ```
 
@@ -129,7 +129,7 @@ La aplicación puede ser desplegada en:
 ## 👨‍💻 Autor(es)
 
 * Alejandra Santamaria Gutierrez
-* Caterine
+* Caterine Suarez
 
 ---
 
