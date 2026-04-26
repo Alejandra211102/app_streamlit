@@ -133,8 +133,5 @@ La aplicación puede ser desplegada en:
 
 ---
 
-## 📌 Notas finales
-
-Este proyecto integra conceptos de análisis de datos, visualización y desarrollo web, permitiendo transformar datos en información útil para la toma de decisiones.
-
-Las visualizaciones fueron diseñadas siguiendo principios de claridad, interpretación y comunicación efectiva de datos.
+## URL PRODUCCIÓN
+https://appapp-smuf5k7naaz7st2fnycsfa.streamlit.app/
